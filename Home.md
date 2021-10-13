@@ -4,4 +4,4 @@
 
 En este portal encontrarás todo lo necesario para operar MozartMovil, desde la configuración en Mozart, uso de la aplicación en producción y la obtención de resultados en Mozart.
 
-[Comenzar a explorar el manual de MozartMovil](https://github.com/yolovany/MozartMovilReleases/wiki/Portal-de-manuales-de-MozartMovil)
+[Comenzar a explorar el manual de MozartMovil](https://github.com/yolovany/MozartMovilReleases/wiki/Men%C3%BA-principal)
