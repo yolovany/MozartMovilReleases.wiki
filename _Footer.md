@@ -1,1 +1,0 @@
-Este espacio fue elaborado por Omar Jovany Hernández Sánchez, desarrollador de MozartMovil en Infotek ¿Alguna duda? llamar a teléfonos de oficina: 6461202615 o 6461206103, correo electrónico: jovany.infotek@gmail.com de Lunes a Viernes de 8:00am a 4:00pm, Sábado de 9:00am a 1:00pm.
