@@ -1,4 +1,4 @@
-**PRÓXIMANENTE**
+
 Este portal aún no termina de escribirse, puede que cierta información aún no esté disponible.
 
 **MENÚ PRINCIPAL.**
