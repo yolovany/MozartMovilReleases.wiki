@@ -4,4 +4,4 @@
 
 En este portal encontrarás todo lo necesario para operar MozartMovil, desde la configuración en Mozart, uso de la aplicación en producción y la obtención de resultados en Mozart.
 
-[Comenzar a explorar el manual de MozartMovil](https://github.com/yolovany/MozartMovilReleases/wiki/Portal-de-manuales-de-MozartMovil#:~:text=Este%20espacio%20fue%20elaborado%20por%20Omar%20Jovany%20Hern%C3%A1ndez%20S%C3%A1nchez%2C%20desarrollador%20de%20MozartMovil%20en%20Infotek%20%C2%BFAlguna%20duda%3F%20llamar%20a%20tel%C3%A9fonos%20de%20oficina%3A%206461202615%20o%206461206103%2C%20correo%20electr%C3%B3nico%3A%20jovany.infotek%40gmail.com%20de%20Lunes%20a%20Viernes%20de%208%3A00am%20a%204%3A00pm%2C%20S%C3%A1bado%20de%209%3A00am%20a%201%3A00pm.)
+[Comenzar a explorar el manual de MozartMovil](https://github.com/yolovany/MozartMovilReleases/wiki/Portal-de-manuales-de-MozartMovil#:~:text=Este%20portal%20a%C3%BAn%20no%20termina%20de%20escribirse%2C%20puede%20que%20cierta%20informaci%C3%B3n%20a%C3%BAn%20no%20est%C3%A9%20disponible.)
