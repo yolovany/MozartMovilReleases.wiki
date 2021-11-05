@@ -1,10 +1,10 @@
 * [Configuración de la aplicación](https://github.com/yolovany/MozartMovilReleases/wiki/Configuraci%C3%B3n-de-la-aplicaci%C3%B3n)
 * [Actualizar catálogos](https://github.com/yolovany/MozartMovilReleases/wiki/Actualizar-cat%C3%A1logos)
 * [Centros de costos](https://github.com/yolovany/MozartMovilReleases/wiki/Centros-de-costos)
-* Control de almacén
-* Selección de empleados
-* Registrar tiempos
-* Registrar destajos
-* Resumen de movimientos
-* Enviar datos al servidor
-* Utilerías
+* [Control de almacén](https://github.com/yolovany/MozartMovilReleases/wiki/Control-de-almac%C3%A9n)
+* [Selección de empleados](https://github.com/yolovany/MozartMovilReleases/wiki/Selecci%C3%B3n-de-empleados)
+* [Registrar tiempos](https://github.com/yolovany/MozartMovilReleases/wiki/Registrar-tiempos)
+* [Registrar destajos](https://github.com/yolovany/MozartMovilReleases/wiki/Registrar-destajos)
+* [Resumen de movimientos](https://github.com/yolovany/MozartMovilReleases/wiki/Resumen-de-movimientos)
+* [Enviar datos al servidor](https://github.com/yolovany/MozartMovilReleases/wiki/Enviar-datos-al-servidor)
+* [Utilerías](https://github.com/yolovany/MozartMovilReleases/wiki/Utiler%C3%ADas)
