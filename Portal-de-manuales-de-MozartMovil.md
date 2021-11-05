@@ -1,5 +1,5 @@
 * [Configuración de la aplicación](https://github.com/yolovany/MozartMovilReleases/wiki/Configuraci%C3%B3n-de-la-aplicaci%C3%B3n)
-* Actualizar catálogos
+* [Actualizar catálogos](https://github.com/yolovany/MozartMovilReleases/wiki/Actualizar-cat%C3%A1logos)
 * Centros de costos
 * Control de almacén
 * Selección de empleados
